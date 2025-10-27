@@ -3,6 +3,5 @@ pandas
 matplotlib
 sqlalchemy
 python-dotenv
-faker
 numpy
 seaborn
